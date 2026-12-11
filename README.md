@@ -23,9 +23,9 @@
 
 </div>
 
-🧑‍💻 About Me
+## 🧑‍💻 About Me
 
-I'm k1run9 — a junior developer who enjoys turning ideas into real digital products.
+I'm **k1run9** — a junior developer who enjoys turning ideas into real digital products.
 
 I combine frontend development, AI, automation and creative web experiences to build things that are actually fun to use.
 
@@ -33,97 +33,68 @@ I combine frontend development, AI, automation and creative web experiences to b
 <tr>
 <td width="50%" valign="top">
 
-🔭 What I'm Building
+### 🔭 What I'm Building
 
-🍡 MIRUKU — anime streaming platform
-
-🎬 KinoFate — movies & series platform
-
-🤖 AI-powered experiments
-
-⚙️ Automation & developer tools
-
-🎨 Experimental web interfaces
+- 🍡 **MIRUKU** — anime streaming platform
+- 🎬 **KinoFate** — movies & series platform
+- 🤖 AI-powered experiments
+- ⚙️ Automation & developer tools
+- 🎨 Experimental web interfaces
 
 </td>
-
 <td width="50%" valign="top">
 
-🎯 What I'm Learning
+### 🎯 What I'm Learning
 
-⚛️ React & modern frontend
-
-🟦 TypeScript
-
-🤖 LLM integration
-
-🐍 Python automation
-
-🧪 QA & debugging
-
-🎨 UI/UX & product design
+- ⚛️ React & modern frontend
+- 🟦 TypeScript
+- 🤖 LLM integration
+- 🐍 Python automation
+- 🧪 QA & debugging
+- 🎨 UI/UX & product design
 
 </td>
 </tr>
 </table>
 
-<br>
+<div align="center">
 
-Build it → Break it → Understand it → Make it better.
+**Build it → Break it → Understand it → Make it better.**
 
-⚡ Current Focus
+</div>
 
-Area
+## ⚡ Current Focus
 
-Focus
+| Area | Focus |
+|:-----|:------|
+| 💻 Frontend | React · Next.js · TypeScript |
+| 🤖 AI / LLM | ChatGPT · Ollama · AI APIs |
+| ⚙️ Automation | Python · Bots · APIs |
+| 🎨 UI / UX | Figma · Responsive Design |
+| 🧪 QA | Testing · Debugging · UX |
+| 🌌 Creative | Anime · Gaming · Experimental Web |
 
-💻 Frontend
-
-React · Next.js · TypeScript
-
-🤖 AI / LLM
-
-ChatGPT · Ollama · AI APIs
-
-⚙️ Automation
-
-Python · Bots · APIs
-
-🎨 UI / UX
-
-Figma · Responsive Design
-
-🧪 QA
-
-Testing · Debugging · UX
-
-🌌 Creative
-
-Anime · Gaming · Experimental Web
-
-🛠️ Tech Arsenal
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
-Frontend
+**Frontend**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" />
 
 <br><br>
 
-Backend & Programming
+**Backend & Programming**
 
 <img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,sqlite,postgres" />
 
 <br><br>
 
-Tools & Workflow
+**Tools & Workflow**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,docker" />
 
 <br><br>
-
-AI & Automation
 
 <img src="https://img.shields.io/badge/AI-LLM%20Integration-BD93F9?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/ChatGPT-Explorer-412991?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -132,48 +103,36 @@ AI & Automation
 
 </div>
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-🍡 MIRUKU
+### 🍡 MIRUKU
 
 A modern anime streaming platform focused on anime discovery, browsing and a clean viewing experience.
-
-<br>
 
 <a href="https://miruku.lol/">
 <img src="https://img.shields.io/badge/🌐_OPEN_MIRUKU-7c3aed?style=for-the-badge&logoColor=white"/>
 </a>
 
-<br><br>
-
-Stack
-
-Frontend Web Streaming Anime UI/UX
+**Stack:** Frontend · Streaming · Anime · UI/UX
 
 </td>
 
 <td width="50%" valign="top">
 
-🎬 KinoFate
+### 🎬 KinoFate
 
 A modern movie & series platform designed around discovery, genres, ratings and popular content.
-
-<br>
 
 <a href="https://kinofate.vercel.app/">
 <img src="https://img.shields.io/badge/🌐_OPEN_KINOFATE-7c3aed?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<br><br>
-
-Stack
-
-Web Streaming Movies Series UI/UX
+**Stack:** Web · Streaming · Movies · Series · UI/UX
 
 </td>
 
@@ -183,32 +142,28 @@ Web Streaming Movies Series UI/UX
 
 <td width="50%" valign="top">
 
-🤖 AI Experiments
+### 🤖 AI Experiments
 
 Experiments with LLM APIs, AI assistants, automation and AI-first development.
 
-<br>
-
-LLM Python APIs Automation
+**Stack:** LLM · Python · APIs · Automation
 
 </td>
 
 <td width="50%" valign="top">
 
-🛠️ Web Experiments
+### 🛠️ Web Experiments
 
 Interfaces, utilities, bots and small applications created while learning and experimenting.
 
-<br>
-
-React JavaScript Python UI
+**Stack:** React · JavaScript · Python · UI
 
 </td>
 
 </tr>
 </table>
 
-📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -222,7 +177,7 @@ React JavaScript Python UI
 
 </div>
 
-🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -234,62 +189,34 @@ React JavaScript Python UI
 
 </div>
 
-🧠 Developer Mindset
+## 🧠 Developer Mindset
+
+| | |
+|:--|:--|
+| 🚀 Ship > Perfect | 🔍 Understand > Copy |
+| 🧪 Test > Assume | 📚 Learn > Stagnate |
+| 🎨 Simple > Complicated | ⚡ Create > Consume |
+
+## 🌌 A Little More About Me
 
 <div align="center">
 
-🧩
-
-Mindset
-
-🚀
-
-Ship > Perfect
-
-🔍
-
-Understand > Copy
-
-🧪
-
-Test > Assume
-
-📚
-
-Learn > Stagnate
-
-🎨
-
-Simple > Complicated
-
-⚡
-
-Create > Consume
-
-</div>
-
-🌌 A Little More About Me
-
-<div align="center">
-
+<pre>
 Frontend      ████████████████░░░░  80%
 AI / LLM      ██████████████░░░░░░  70%
 Automation    ██████████████░░░░░░  70%
 UI / UX       ███████████████░░░░░  75%
 QA            ███████████░░░░░░░░░  55%
 Creative      █████████████████░░░  85%
-
-<br>
+</pre>
 
 I like building things that combine technology with creativity.
 
-<br>
-
-anime · code · ai · gaming · design · automation
+**anime · code · ai · gaming · design · automation**
 
 </div>
 
-📫 Connect
+## 📫 Connect
 
 <div align="center">
 
