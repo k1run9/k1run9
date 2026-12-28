@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">k1run9 — Developer, AI, Automation, Creative Web</title>
+  <desc id="heroDesc">Dark purple banner with the name k1run9, a short introduction and a code card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060611"/>
+      <stop offset="0.52" stop-color="#0c0821"/>
+      <stop offset="1" stop-color="#130b2f"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#6d28d9" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.38"/>
+      <stop offset="0.6" stop-color="#1d4ed8" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#db2777" stop-opacity="0.32"/>
+      <stop offset="0.6" stop-color="#db2777" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#db2777" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternCnits="userSpaceOnUse">
+      <path d="M 42 0 L 0 0 0 42" fill="none" stroke="#a78bfa" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="nameGrad" x1="70" y1="140" x2="470" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.42" stop-color="#ede9fe"/>
+      <stop offset="0.76" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="76" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="718" y1="62" x2="1132" y2="358" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.8"/>
+      <stop offset="0.55" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.6"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#04030c" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <circle cx="1030" cy="70" r="310" fill="url(#glowViolet)"/>
+  <circle cx="130" cy="400" r="320" fill="url(#glowBlue)"/>
+  <circle cx="640" cy="430" r="240" fill="url(#glowPink)"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="18" fill="none" stroke="#8b5cf6" stroke-opacity="0.25"/>
+
+  <!-- orbit rings behind the code card -->
+  <g transform="translate(925 210)">
+    <circle r="292" fill="none" stroke="#22d3ee" stroke-opacity="0.1"/>
+    <circle r="238" fill="none" stroke="#a78bfa" stroke-opacity="0.22"/>
+    <circle r="253" fill="none" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="2 14" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- small floating particles -->
+  <g>
+    <circle cx="664" cy="86" r="3" fill="#c084fc" opacity="0.75">
+      <animate attributeName="opacity" values="0.75;0.25;0.75" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1152" cy="332" r="3.5" fill="#67e8f9" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.2;0.7" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="690" cy="370" r="2.5" fill="#f472b6" opacity="0.65"/>
+    <path d="M626 154 h12 M632 148 v12" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1146 150 h10 M1151 145 v10" stroke="#67e8f9" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- left column -->
+  <g transform="translate(76 46)">
+    <rect width="186" height="34" rx="17" fill="#8b5cf6" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <circle cx="20" cy="17" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="21.5" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11.5" font-weight="600" letter-spacing="1.5" fill="#ddd6fe">OPEN TO COLLAB</text>
+  </g>
+
+  <text x="78" y="132" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" letter-spacing="4" fill="#c4b5fd">HELLO, I'M</text>
+  <text x="70" y="232" font-family="Segoe UI, Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="112" font-weight="800" letter-spacing="-4" fill="url(#nameGrad)">k1run9</text>
+  <rect x="76" y="255" width="104" height="6" rx="3" fill="url(#accentGrad)"/>
+
+  <text x="76" y="303" font-family="Segoe UI, Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#f4f1ff">Developer · AI · Automation · Creative Web</text>
+  <text x="76" y="336" font-family="Segoe UI, Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="15.5" fill="#9ca7c4">Turning ideas into practical tools, experiments and digital products.</text>
+
+  <g font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11.5" font-weight="600" letter-spacing="1.5">
+    <rect x="76" y="360" width="54" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="103" y="378.5" text-anchor="middle" fill="#ddd6fe">AI</text>
+    <rect x="140" y="360" width="134" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#67e8f9" stroke-opacity="0.4"/>
+    <text x="207" y="378.5" text-anchor="middle" fill="#cffafe">AUTOMATION</text>
+    <rect x="284" y="360" width="66" height="28" rx="14" fill="#ec4899" fill-opacity="0.1" stroke="#f472b6" stroke-opacity="0.4"/>
+    <text x="317" y="378.5" text-anchor="middle" fill="#f1cfe8">WEB</text>
+  </g>
+
+  <!-- code card -->
+  <g>
+    <rect x="718" y="62" width="414" height="296" rx="20" fill="#08061a" fill-opacity="0.92" stroke="url(#cardStroke)" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <circle cx="744" cy="83" r="5" fill="#f472b6"/>
+    <circle cx="762" cy="83" r="5" fill="#fbbf24"/>
+    <circle cx="780" cy="83" r="5" fill="#34d399"/>
+    <text x="1108" y="87" text-anchor="end" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11" fill="#76749c">k1run9.ts</text>
+    <line x1="718" y1="104" x2="1132" y2="104" stroke="#8b5cf6" stroke-opacity="0.25"/>
+
+    <g font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="15.5" font-weight="500">
+      <text x="744" y="143" xml:space="preserve"><tspan fill="#c084fc">const</tspan><tspan fill="#e9e6ff"> k1run9</tspan><tspan fill="#94a3b8"> = {</tspan></text>
+      <text x="744" y="170" xml:space="preserve"><tspan fill="#94a3b8">  </tspan><tspan fill="#93c5fd">role</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#86efac">"developer"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="744" y="197" xml:space="preserve"><tspan fill="#94a3b8">  </tspan><tspan fill="#93c5fd">focus</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#86efac">"ai"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"web"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"automation"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="744" y="224" xml:space="preserve"><tspan fill="#94a3b8">  </tspan><tspan fill="#93c5fd">building</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#86efac">"Jarvis"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"URROWSTORE"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="744" y="251" xml:space="preserve"><tspan fill="#94a3b8">  </tspan><tspan fill="#93c5fd">stack</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#86efac">"ts"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"python"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"react"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="744" y="278" xml:space="preserve"><tspan fill="#94a3b8">  </tspan><tspan fill="#93c5fd">motto</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#86efac">"ship. learn. improve."</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="744" y="305" xml:space="preserve"><tspan fill="#94a3b8">};</tspan></text>
+      <rect x="763" y="290" width="8" height="17" rx="1.5" fill="#c084fc">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <line x1="718" y1="326" x2="1132" y2="326" stroke="#8b5cf6" stroke-opacity="0.22"/>
+    <text x="744" y="345" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11" fill="#8b89b3">TypeScript</text>
+    <text x="1108" y="345" text-anchor="end" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11" fill="#6d6b94">UTF-8 · LF</text>
+  </g>
+</svg>

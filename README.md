@@ -1,247 +1,203 @@
 <div align="center">
+  <img width="100%" src="assets/hero.svg" alt="k1run9 — Developer, AI, Automation, Creative Web"/>
+  <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,35:16002b,70:302b63,100:5b2cff&text=k1run9&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=DEVELOPER%20%E2%80%A2%20AI%20%E2%80%A2%20CREATIVE%20TECH&descSize=17&descAlignY=61&animation=fadeIn"/>
-
-<br>
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=B98CFF&center=true&vCenter=true&width=700&height=70&lines=Hey%2C+I'm+k1run9+%F0%9F%91%8B;Junior+Frontend+Developer;AI+%2F+LLM+Integration+Explorer;Building+Web+Apps+%26+Automation;Anime+%E2%80%A2+Gaming+%E2%80%A2+Creative+Tech" alt="Typing SVG"/>
-</a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=k1run9&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS"/>
-
-<br><br>
-
-<a href="https://github.com/k1run9">
-<img src="https://img.shields.io/badge/GitHub-k1run9-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/k1run9?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-EXPLORE-7c3aed?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/FEATURED_PROJECTS-7c3aed?style=for-the-badge" alt="Featured projects"/>
+  </a>
+  <a href="#more-projects">
+    <img src="https://img.shields.io/badge/MORE_PROJECTS-6d28d9?style=for-the-badge" alt="More projects"/>
+  </a>
+  <a href="#toolbox">
+    <img src="https://img.shields.io/badge/TOOLBOX-4c1d95?style=for-the-badge" alt="Toolbox"/>
+  </a>
 </div>
 
-## 🧑‍💻 About Me
+## About Me
 
-I'm **k1run9** — a junior developer who enjoys turning ideas into real digital products.
+I'm **k1run9**, a developer who enjoys turning ideas into real products. I work where **AI, automation and the web** meet: desktop assistants, streaming platforms, plugin stores and practical tools.
 
-I combine frontend development, AI, automation and creative web experiences to build things that are actually fun to use.
+- 🔭 **Currently building:** [Jarvis](https://github.com/k1run9/jarvis) and [URROWSTORE](https://github.com/k1run9/urrowstore)
+- 🧠 **Exploring:** local AI agents, computer-use automation, Python tooling and creative interfaces
+- 🤝 **Open to:** interesting projects, collaborations and junior opportunities
+- ⚙️ **Approach:** build it → test it → understand it → make it better
+
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔭 What I'm Building
+<img src="https://img.shields.io/badge/OPEN_SOURCE-7c3aed?style=flat-square&logo=github&logoColor=white" alt="Open source"/> <img src="https://img.shields.io/badge/RELEASE-v1.3.1-a855f7?style=flat-square&logo=github&logoColor=white" alt="Latest release v1.3.1"/>
 
-- 🍡 **MIRUKU** — anime streaming platform
-- 🎬 **KinoFate** — movies & series platform
-- 🤖 AI-powered experiments
-- ⚙️ Automation & developer tools
-- 🎨 Experimental web interfaces
+### 🤖 Jarvis
+
+A **voice-first AI desktop assistant for Windows**. Wake word, local RU/EN speech recognition, a real agent powered by opencode, screen vision, control of Windows apps, document creation and MCP connectors.
+
+**Stack:** Electron · React · TypeScript · C# · opencode
+
+<a href="https://github.com/k1run9/jarvis"><img src="https://img.shields.io/badge/REPOSITORY-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a> <a href="https://github.com/k1run9/jarvis/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/RELEASE-v1.3.1-111827?style=for-the-badge&logo=github&logoColor=white" alt="Latest release"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 What I'm Learning
+<img src="https://img.shields.io/badge/OPEN_SOURCE-7c3aed?style=flat-square&logo=github&logoColor=white" alt="Open source"/> <img src="https://img.shields.io/badge/LAMPA_STORE-22d3ee?style=flat-square" alt="Lampa store"/>
 
-- ⚛️ React & modern frontend
-- 🟦 TypeScript
-- 🤖 LLM integration
-- 🐍 Python automation
-- 🧪 QA & debugging
-- 🎨 UI/UX & product design
+### 📦 URROWSTORE
+
+A **plugin store for the Lampa media center**. Browse the catalog, install plugins and see upfront whether each one works out of the box or needs extra setup.
+
+**Stack:** JavaScript · Lampa · GitHub Actions
+
+<a href="https://github.com/k1run9/urrowstore"><img src="https://img.shields.io/badge/REPOSITORY-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a> <a href="https://cdn.jsdelivr.net/gh/k1run9/urrowstore@v4.3.2/loader.js"><img src="https://img.shields.io/badge/LOADER-v4.3.2-0891b2?style=for-the-badge&logo=javascript&logoColor=white" alt="Loader for Lampa"/></a>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+## More Projects
 
-**Build it → Break it → Understand it → Make it better.**
-
-</div>
-
-## ⚡ Current Focus
-
-| Area | Focus |
-|:-----|:------|
-| 💻 Frontend | React · Next.js · TypeScript |
-| 🤖 AI / LLM | ChatGPT · Ollama · AI APIs |
-| ⚙️ Automation | Python · Bots · APIs |
-| 🎨 UI / UX | Figma · Responsive Design |
-| 🧪 QA | Testing · Debugging · UX |
-| 🌌 Creative | Anime · Gaming · Experimental Web |
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" />
-
-<br><br>
-
-**Backend & Programming**
-
-<img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,sqlite,postgres" />
-
-<br><br>
-
-**Tools & Workflow**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,docker" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/AI-LLM%20Integration-BD93F9?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChatGPT-Explorer-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-Local%20AI-111827?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Automation-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-</div>
-
-## 🚀 Featured Projects
+*Some projects are private-source; live links are included where available.*
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/LIVE-0ea5e9?style=flat-square" alt="Live"/> <img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/>
 
 ### 🍡 MIRUKU
 
-A modern anime streaming platform focused on anime discovery, browsing and a clean viewing experience.
+Anime streaming platform focused on discovery, browsing and a clean viewing experience, powered by the Anilibria API and Supabase.
 
-<a href="https://miruku.lol/">
-<img src="https://img.shields.io/badge/🌐_OPEN_MIRUKU-7c3aed?style=for-the-badge&logoColor=white"/>
-</a>
+**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase
 
-**Stack:** Frontend · Streaming · Anime · UI/UX
+<a href="https://miruku.lol/"><img src="https://img.shields.io/badge/OPEN_MIRUKU-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="Open MIRUKU"/></a>
 
 </td>
-
 <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/LIVE-0ea5e9?style=flat-square" alt="Live"/> <img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/>
 
 ### 🎬 KinoFate
 
-A modern movie & series platform designed around discovery, genres, ratings and popular content.
+Movie and series platform designed around discovery, genres and ratings, with a clean interface and Supabase at its core.
 
-<a href="https://kinofate.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_OPEN_KINOFATE-7c3aed?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase
 
-**Stack:** Web · Streaming · Movies · Series · UI/UX
+<a href="https://kinofate.vercel.app/"><img src="https://img.shields.io/badge/OPEN_KINOFATE-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="Open KinoFate"/></a>
 
 </td>
-
 </tr>
-
 <tr>
-
 <td width="50%" valign="top">
 
-### 🤖 AI Experiments
+<img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/> <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 
-Experiments with LLM APIs, AI assistants, automation and AI-first development.
+### 💡 LAMYBGOY
 
-**Stack:** LLM · Python · APIs · Automation
+Python app that syncs **Broadlink LB27 R1** RGB lamps with system audio and on-screen color: cinema, anime, stream, horror and party modes, multi-lamp setups, sleep timer and calibration.
+
+**Stack:** Python · Broadlink LAN · audio & screen analysis
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🛠️ Web Experiments
+<img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/> <img src="https://img.shields.io/badge/AI_AUTOMATION-7c3aed?style=flat-square" alt="AI automation"/>
 
-Interfaces, utilities, bots and small applications created while learning and experimenting.
+### 🗞️ BG News Agents
 
-**Stack:** React · JavaScript · Python · UI
+Autonomous news pipeline for Bulgaria: RSS discovery, dedupe and ranking, AI-written posts in a house style, a moderation queue and scheduled Telegram / Facebook publishing.
+
+**Stack:** TypeScript · Node.js · SQLite · LLM API · Telegram / Facebook
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+<img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/> <img src="https://img.shields.io/badge/FULL_STACK-6d28d9?style=flat-square" alt="Full stack"/>
+
+### 🧰 OmiliLib
+
+Full-stack catalog of **340+ tools in 8 categories**, with filters, favorites, side-by-side comparison, ratings and light / dark themes.
+
+**Stack:** React · Vite · Tailwind CSS · Node.js · MongoDB
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/> <img src="https://img.shields.io/badge/STREAMING-0891b2?style=flat-square" alt="Streaming"/>
+
+### 🌸 AniMalia
+
+Anime streaming site with free sources. An early Next.js 16 and React 19 build with Prisma and Tailwind CSS.
+
+**Stack:** Next.js · React · TypeScript · Prisma · Tailwind CSS
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PRIVATE_SOURCE-475569?style=flat-square" alt="Private source"/> <img src="https://img.shields.io/badge/FULL_STACK-6d28d9?style=flat-square" alt="Full stack"/>
+
+### 🍣 Getsushi
+
+Food ordering platform with menu, cart, checkout, admin panel and CMS, packaged for production with Docker, Nginx, PostgreSQL and Redis.
+
+**Stack:** Next.js · Python · PostgreSQL · Redis · Docker
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🌐 More on GitHub
+
+Public repositories, releases and experiments live on my GitHub profile.
+
+<br/>
+
+<a href="https://github.com/k1run9?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_REPOSITORIES-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/></a>
+
+</td>
 </tr>
 </table>
 
-## 📊 GitHub Analytics
+## Toolbox
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=k1run9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=BD93F9&text_color=C9D1D9&count_private=true&include_all_commits=true"/>
+**Languages & Frontend**
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k1run9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=C9D1D9&langs_count=8"/>
+<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,vite,html,css" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Vite, HTML, CSS"/>
 
-<br><br>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=k1run9&theme=tokyonight&hide_border=true&background=0D1117&ring=BD93F9&fire=BD93F9&currStreakLabel=BD93F9"/>
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,mongodb,redis,sqlite" alt="Node.js, FastAPI, PostgreSQL, Supabase, MongoDB, Redis, SQLite"/>
+
+<br/>
+
+**Desktop, AI & Ops**
+
+<img src="https://skillicons.dev/icons?i=electron,cs,docker,nginx,git,githubactions,vercel,linux" alt="Electron, C#, Docker, Nginx, Git, GitHub Actions, Vercel, Linux"/>
+
+<br/><br/>
+
+**Also working with:** opencode · MCP · Prisma · local speech recognition (GigaAM / Parakeet) · Broadlink LAN
 
 </div>
 
-## 🐍 Contribution Snake
+## Let's Connect
 
 <div align="center">
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k1run9/k1run9/output/github-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k1run9/k1run9/output/github-snake.svg"/>
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/k1run9/k1run9/output/github-snake.svg"/>
-</picture>
+Have an interesting idea or project? Let's talk.
 
-</div>
+<a href="https://github.com/k1run9"><img src="https://img.shields.io/badge/GitHub-k1run9-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub k1run9"/></a>
 
-## 🧠 Developer Mindset
+<br/><br/>
 
-| | |
-|:--|:--|
-| 🚀 Ship > Perfect | 🔍 Understand > Copy |
-| 🧪 Test > Assume | 📚 Learn > Stagnate |
-| 🎨 Simple > Complicated | ⚡ Create > Consume |
-
-## 🌌 A Little More About Me
-
-<div align="center">
-
-<pre>
-Frontend      ████████████████░░░░  80%
-AI / LLM      ██████████████░░░░░░  70%
-Automation    ██████████████░░░░░░  70%
-UI / UX       ███████████████░░░░░  75%
-QA            ███████████░░░░░░░░░  55%
-Creative      █████████████████░░░  85%
-</pre>
-
-I like building things that combine technology with creativity.
-
-**anime · code · ai · gaming · design · automation**
-
-</div>
-
-## 📫 Connect
-
-<div align="center">
-
-<a href="https://github.com/k1run9">
-<img src="https://img.shields.io/badge/GitHub-k1run9-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=7c3aed" width="70%"/>
-
-<br>
-
-Open to interesting projects, collaborations and junior opportunities.
-
-<br>
-
-Let's build something cool. ⚡
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:5b2cff,35:302b63,70:16002b,100:090014&section=footer"/>
+<img width="100%" src="assets/footer.svg" alt="Let's build something cool — k1run9"/>
 
 </div>

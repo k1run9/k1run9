@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-labelledby="footerTitle">
+  <title id="footerTitle">Let's build something cool — k1run9</title>
+  <defs>
+    <linearGradient id="edgeLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="1"/>
+      <stop offset="0.75" stop-color="#22d3ee" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="83" rx="18" fill="#0b081b" stroke="#8b5cf6" stroke-opacity="0.28"/>
+  <rect x="120" y="0.5" width="960" height="1.5" fill="url(#edgeLine)"/>
+  <g font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">
+    <text x="600" y="38" font-size="14" font-weight="600" letter-spacing="3.2" fill="#d8ccff">LET'S BUILD SOMETHING COOL</text>
+    <text x="600" y="62" font-size="12" letter-spacing="1.8" fill="#8a86ad">k1run9  ·  ship → learn → improve</text>
+  </g>
+  <circle cx="396" cy="33" r="2.5" fill="#34d399"/>
+  <circle cx="804" cy="33" r="2.5" fill="#22d3ee"/>
+</svg>
