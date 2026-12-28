@@ -28,7 +28,7 @@ I'm **k1run9**, a developer who enjoys turning ideas into real products. I work 
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/OPEN_SOURCE-7c3aed?style=flat-square&logo=github&logoColor=white" alt="Open source"/> <img src="https://img.shields.io/badge/RELEASE-v1.3.1-a855f7?style=flat-square&logo=github&logoColor=white" alt="Latest release v1.3.1"/>
+<img src="https://img.shields.io/badge/OPEN_SOURCE-7c3aed?style=flat-square&logo=github&logoColor=white" alt="Open source"/> <img src="https://img.shields.io/badge/MIT_LICENSE-8b5cf6?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="MIT license"/>
 
 ### 🤖 Jarvis
 
